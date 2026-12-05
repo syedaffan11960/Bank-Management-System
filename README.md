@@ -1,16 +1,16 @@
-# Bank Management System
+ Bank Management System
 
-## About the Project
+ About the Project
 
-Our Bank Management System is a group project developed using the C programming language for our Programming Fundamentals course.
+Our Bank Management System is a group project developed using the C programming language for our programming fundamentals lab course
 
-The idea behind this project is to create a simple banking program where users can manage bank accounts and perform basic banking operations through a menu. We tried to make the program easy to understand and use.
+The motive behind this project is to create a simple banking program where users can manage bank accounts and perform basic banking operations through a menu we tried to make the program easy to understand and use
 
-## Features
+Features
 
-1. Create Account: Create a new bank account with an account number, name, phone number, and initial balance.
+1. Create Account: Creates a new bank account with an account number, name, phone number, and initial balance
 
-2. Display All Accounts: View the details of all existing accounts.
+2. Display All Accounts: shows the details of all existing accounts
 
 3. Search Account: Find a specific account using its account number.
 
@@ -26,9 +26,9 @@ The idea behind this project is to create a simple banking program where users c
 
 9. Save Data: Store account information in a file so it can be loaded again when the program runs.
 
-## Programming Concepts Used
+ Programming Concepts Used
 
-During this project, we used different C programming concepts, including:
+we have used different C programming concepts including:
 
 • Structures
 • Arrays
@@ -38,14 +38,14 @@ During this project, we used different C programming concepts, including:
 • Switch Statements
 • File Handling
 
-## How to Run the Program
+ How to Run the Program
 
 1. Download or clone this repository.
-2. Open the project in a C compiler such as Code::Blocks or Dev C++.
-3. Compile and run the program.
+2. Open the project in a C compiler such as dev C++.
+3. Compile and run the program
 4. Select an option from the main menu to use the banking features.
 
-## Project Team
+Project Team
 
 This project was created by:
 
@@ -55,9 +55,9 @@ This project was created by:
 4. Areesha Majid
 5. Muhammad Ikrash Asif
 
-## Purpose
+Purpose
 
-The main purpose of this project was to improve our understanding of C programming by applying the concepts we learned in class. It also helped us develop teamwork, problem solving, and practical programming skills.
+The main purpose of this project was to improve our understanding of C programming by applying the concepts we learned in class it also helped us develop teamwork, problem solving, and practical programming skills.
 
 Language: C
 
