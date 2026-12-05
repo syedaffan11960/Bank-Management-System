@@ -1,6 +1,6 @@
- Bank Management System
+Bank Management System
 
- About the Project
+About the Project
 
 Our Bank Management System is a group project developed using the C programming language for our programming fundamentals lab course
 
@@ -8,59 +8,72 @@ The motive behind this project is to create a simple banking program where users
 
 Features
 
-1. Create Account: Creates a new bank account with an account number, name, phone number, and initial balance
 
-2. Display All Accounts: shows the details of all existing accounts
 
-3. Search Account: Find a specific account using its account number.
 
-4. Deposit Money: Add money to an existing account.
 
-5. Withdraw Money: Withdraw money if sufficient balance is available.
+Create Account: Creates a new bank account with an account number, name, phone number, and initial balance
 
-6. Check Balance: Check the current balance of an account.
 
-7. Edit Account: Update the name and phone number of an account.
 
-8. Send Money: Transfer money from one account to another.
+Display All Accounts: shows the details of all existing accounts
 
-9. Save Data: Store account information in a file so it can be loaded again when the program runs.
 
- Programming Concepts Used
+
+Search Account: Find a specific account using its account number.
+
+
+
+Deposit Money: Add money to an existing account.
+
+
+
+Withdraw Money: Withdraw money if sufficient balance is available.
+
+
+
+Check Balance: Check the current balance of an account.
+
+
+
+Edit Account: Update the name and phone number of an account.
+
+
+
+Send Money: Transfer money from one account to another.
+
+
+
+Save Data: Store account information in a file so it can be loaded again when the program runs.
+
+Programming Concepts Used
 
 we have used different C programming concepts including:
 
-• Structures
-• Arrays
-• Functions
-• Loops
-• Conditional Statements
-• Switch Statements
-• File Handling
+structures,array,Functions,Loops,conditional Statements,Switch Statement and File Handling
 
- How to Run the Program
+How To Run the Program
 
-1. Download or clone this repository.
-2. Open the project in a C compiler such as dev C++.
-3. Compile and run the program
-4. Select an option from the main menu to use the banking features.
+download or clone this repository open the project in a C compiler such as dev C++ compile and run the program select an option from the main menu to use the banking features.
 
 Project Team
 
 This project was created by:
 
-1. Affan Nadeem
-2. Abdul Hadi
-3. Abdul Raffy
-4. Areesha Majid
-5. Muhammad Ikrash Asif
+1. Syed Affan Nadeem
+
+2.Abdul Hadi
+
+3.Abdul Raffy
+
+4.Areesha Majid
+
+5.Muhammad Ikrash asif
 
 Purpose
 
-The main purpose of this project was to improve our understanding of C programming by applying the concepts we learned in class it also helped us develop teamwork, problem solving, and practical programming skills.
+the main purpose of this project was to improve our understanding of C programming by applying the concepts we learned in class it also helped us develop teamwork problem solving, and practical programming skills.
 
-Language: C
+Course:Programming Fundamentals
 
-Course: Programming Fundamentals
-
-Project Type: Group Project
+Project Type: Group Projeect
